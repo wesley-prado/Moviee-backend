@@ -1,10 +1,11 @@
 # 🎬 Moviee - Movie Reservation System
 
-Moviee is a back-end system for a movie reservation service built with Java 21 and Spring Boot.  
-The service allows users to sign up, log in, browse movies, reserve seats for specific showtimes,
-and manage their reservations.  
-The system features user authentication with OAuth2, role-based authorization, movie and session
-management, seat reservation functionality, and reporting on reservations.
+Moviee is a back-end for a movie reservation service built with Java 21 and Spring Boot.
+
+> **Status: work in progress.** User sign-up and login, movies, genres, rooms and sessions are
+> in place. Seat reservation and reporting are **not implemented yet**: the `Ticket` entity exists,
+> with a unique constraint on session and seat, but there is no booking endpoint and
+> `BookingService` is a stub.
 
 ## Technology Stack
 
@@ -53,6 +54,12 @@ src/main/java/com/codemages/Moviee
 ```
 
 ## Features
+
+### Cinema Management
+
+- Movies and genres
+- Rooms with rows and seats
+- Sessions, with validation against overlapping times
 
 ### User Authentication and Authorization
 
